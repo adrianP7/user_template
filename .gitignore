@@ -5,6 +5,10 @@
 *.tfstate.backup
 .terraform.tfstate.lock.info
 
+# Mutation testing (mutmut)
+mutants/
+mutmut-results.txt
+
 # Terraform: pliki planu i logi
 *.tfplan
 tfplan
