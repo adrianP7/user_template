@@ -11,6 +11,10 @@ tfplan
 crash.log
 crash.*.log
 
+# Raporty coverage (pytest-cov)
+coverage.xml
+.coverage
+
 # Terraform: zmienne i override'y lokalne (mogą zawierać sekrety)
 *.tfvars
 *.tfvars.json
