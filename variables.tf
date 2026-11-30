@@ -3,6 +3,7 @@ variable "resource_group_name" {
   type        = string
 }
 
+# Nieużywana w aktywnych plikach, ale wymagana przez ćwiczenia (vm.tf.disabled, storage.tf.disabled).
 variable "location" {
   description = "Region demo (ustawiany przez TF_VAR_location)."
   type        = string
